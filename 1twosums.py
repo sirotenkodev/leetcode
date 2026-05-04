@@ -4,8 +4,6 @@
 
 # You can return the answer in any order.
 
- 
-
 # Example 1:
 
 # Input: nums = [2,7,11,15], target = 9
@@ -29,10 +27,10 @@ class Solution:
                 if nums[i] + nums[j] == target:
                     return [i, j]
 
-s = Solution()  
+s = Solution()
 n1 = [2,7,11,15]
 n2 = [3,2,4]
-n3 = [3,3]             
+n3 = [3,3]
 print(s.twoSum(n1, 9))
 print(s.twoSum(n2, 6))
 print(s.twoSum(n3, 6))
